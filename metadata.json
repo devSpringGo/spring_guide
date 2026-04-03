@@ -1,0 +1,7 @@
+{
+  "name": "SpringGuide",
+  "description": "Nền tảng Hướng dẫn Địa phương Toàn diện - Người bạn đồng hành trong mọi hành trình.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
